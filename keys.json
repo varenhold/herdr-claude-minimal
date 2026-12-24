@@ -1,0 +1,8 @@
+{
+  "global": {
+    "ctrl-t": { "command": "tab.new", "args": { "folder": "@CLAUDE_DIR@", "argv": ["claude"] } },
+    "ctrl-n": { "command": "tab.new", "args": { "folder": "@CLAUDE_DIR@", "argv": ["claude"] } },
+    "ctrl-shift-t": { "command": "tab.new", "args": { "folder": "@HOME@" } },
+    "ctrl-shift-n": { "command": "tab.new", "args": { "folder": "@HOME@" } }
+  }
+}

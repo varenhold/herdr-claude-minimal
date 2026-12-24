@@ -1,0 +1,14 @@
+herdr-claude-minimal
+
+layouts/claude-minimal.json is derived from the "main" layout, and
+mods/tabs-usage/ from the "tabs" and "terminals-bar" mods, all shipped with the
+Herdr desktop app (https://herdr.dev) under the Apache License 2.0. Changes:
+
+- layouts/claude-minimal.json: no sidebar header or footer; usage card in the
+  sidebar; context bar in the bottom row; tab bar replaced by tabs-usage.
+- mods/tabs-usage/main.js: round window buttons using the terminals-bar icons
+  (copied as tm-win-*.svg).
+
+The claude-usage and claude-context mods and the Claude Code plugins that feed
+them are by Henri Beck (https://github.com/HenriBeck/herdr-plugins). They are
+not part of this repository; install.sh downloads them from there.
